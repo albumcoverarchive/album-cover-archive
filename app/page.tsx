@@ -271,6 +271,17 @@ const albums: Album[] = [
     apple: "https://music.apple.com/us/album/wave/1484688152",
     youtube: "https://music.youtube.com/playlist?list=OLAK5uy_mMP_Lfy2IRk0Cw-prxQaEv9y2y-yVIURM",
   },
+  {
+    id: 24,
+    title: "WhyKiiiKiii",
+    artist: "KiiiKiii",
+    year: "2026",
+    genre: "K-Pop",
+    image: "/covers/24_Whykk_kk.jpeg",
+    spotify: "https://open.spotify.com/album/5k18hWGQBeS8a0CchCJrf6",
+    apple: "https://music.apple.com/us/album/whykiiikiii-ep/6796609538",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_mgWhcdaHMjhs_2Qx7uAzxCwAIEyDpWjs0",
+  },
   ];
 
 const PER_PAGE = 16;

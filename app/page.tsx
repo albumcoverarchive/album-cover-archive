@@ -282,6 +282,17 @@ const albums: Album[] = [
     apple: "https://music.apple.com/us/album/whykiiikiii-ep/6796609538",
     youtube: "https://music.youtube.com/playlist?list=OLAK5uy_mgWhcdaHMjhs_2Qx7uAzxCwAIEyDpWjs0",
   },
+    {
+    id: 25,
+    title: "LOVE DIVE",
+    artist: "IVE",
+    year: "2022",
+    genre: "K-Pop",
+    image: "/covers/25_22_LV_IVE.webp",
+    spotify: "https://open.spotify.com/album/1AFVTHHm7kKoQ6Rgb25x3p",
+    apple: "https://music.apple.com/us/album/love-dive-single/1616804151",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_n9Gf23ypkJ2x-xlXveQpPNh-tQEOt5psg",
+  },
   ];
 
 const PER_PAGE = 16;

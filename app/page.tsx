@@ -293,6 +293,17 @@ const albums: Album[] = [
     apple: "https://music.apple.com/us/album/love-dive-single/1616804151",
     youtube: "https://music.youtube.com/playlist?list=OLAK5uy_n9Gf23ypkJ2x-xlXveQpPNh-tQEOt5psg",
   },
+    {
+    id: 26,
+    title: "TUNE & PLAY",
+    artist: "TUIDE",
+    year: "2026",
+    genre: "K-Pop",
+    image: "/covers/26_26_TP_TUIDE.webp",
+    spotify: "https://open.spotify.com/album/6ctU4KzuUCZk9ZR8n0p6FN",
+    apple: "https://music.apple.com/us/album/sun-kiss/6795782851",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_klafA1YFfIX7zxavXzsZbcb1kB3hYzvZ0",
+  },
   ];
 
 const PER_PAGE = 16;

@@ -304,6 +304,215 @@ const albums: Album[] = [
     apple: "https://music.apple.com/us/album/sun-kiss/6795782851",
     youtube: "https://music.youtube.com/playlist?list=OLAK5uy_klafA1YFfIX7zxavXzsZbcb1kB3hYzvZ0",
   },
+    {
+    id: 27,
+    title: "LOOP",
+    artist: "Yves",
+    year: "2024",
+    genre: "K-Pop",
+    image: "/covers/27_24_LOOP_Yves.webp",
+    spotify: "https://open.spotify.com/album/1j8kzYnKuztDWliT8V8Qto",
+    apple: "https://music.apple.com/us/album/loop-ep/1748507366",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_mVu2bz7F9pqhT0X_vNMriH3rfeHzy6UzM",
+  },
+  {
+    id: 28,
+    title: "Soft Error",
+    artist: "Yves",
+    year: "2025",
+    genre: "K-Pop",
+    image: "/covers/28_25_SE_Yves.webp",
+    spotify: "https://open.spotify.com/album/1FKp8rzndJTPygzxV8rq98",
+    apple: "https://music.apple.com/us/album/soft-error-ep/1827426894",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_l758208lN6L3ERFyWzXjhiiWLek5oVTBo",
+  },
+  {
+    id: 29,
+    title: "Less than a Lover",
+    artist: "JENNIE",
+    year: "2026",
+    genre: "Pop",
+    image: "/covers/29_26_LtaL_JN.webp",
+    spotify: "https://open.spotify.com/album/5ROqmKvvTaQ9IOHlElStj2",
+    apple: "https://music.apple.com/us/album/less-than-a-lover/6793277024",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_nhJUUf2HaUZgNueaYN_EG4-MNhy71UT3U",
+  },
+  {
+    id: 30,
+    title: "Fallen Angel",
+    artist: "JENNIE",
+    year: "2026",
+    genre: "Pop",
+    image: "/covers/30_26_FA_JN.webp",
+    spotify: "https://open.spotify.com/album/65w21mMPOHN63hNU5z1FYL",
+    apple: "https://music.apple.com/us/album/fallen-angel/6804046952",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_lN4YSvus-9hFswCW9EQfjK-0h2XIn9DQ0",
+  },
+  {
+    id: 31,
+    title: "new trick",
+    artist: "ROSÉ",
+    year: "2026",
+    genre: "Pop",
+    image: "/covers/31_26_nt_ROSE.webp",
+    spotify: "https://open.spotify.com/album/4HrG5QKffOfqTOoaSnAcq3",
+    apple: "https://music.apple.com/us/album/new-trick/6812894902",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_nxJ96ehbyX2b6i2xi0kq8YDNvNExvtUgM",
+  },
+  {
+    id: 32,
+    title: "Skibidi",
+    artist: "Girls' Generation-HRS",
+    year: "2026",
+    genre: "K-Pop",
+    image: "/covers/32_26_Skibidi_HRS.webp",
+    spotify: "https://open.spotify.com/album/1gOc9AX3LDW6Q84YCDO0Wq",
+    apple: "https://music.apple.com/us/album/skibidi/6803731727",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_lbWtStmXPf_DV3hS4qaIAdnYcJ7L1l96k",
+  },
+  {
+    id: 33,
+    title: "Looks Can Kill",
+    artist: "IVE",
+    year: "2026",
+    genre: "K-Pop",
+    image: "/covers/33_26_LCK_IVE.webp",
+    spotify: "https://open.spotify.com/album/0Vq9KyuTQg7Wo1NJfXwyTm",
+    apple: "https://music.apple.com/us/album/looks-can-kill/6822369065",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_k5b4-J3_AKPkCbd5KdGrWQ4q5XR9Dlz8M",
+  },
+  {
+    id: 34,
+    title: "NEON",
+    artist: "A2O & A2O LITE",
+    year: "2026",
+    genre: "K-Pop",
+    image: "/covers/34_26_NEON_A2O.webp",
+    spotify: "https://open.spotify.com/album/4LcuVwt8mIj0SIoWQqnDkd",
+    apple: "https://music.apple.com/us/album/neon/6820428726",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_mED9K-r1MWHYKBFcbTpn_DgEQ8HgKPnsI",
+  },
+  {
+    id: 35,
+    title: "Delulu Pack",
+    artist: "KiiiKiii",
+    year: "2026",
+    genre: "K-Pop",
+    image: "/covers/35_26_delulu_KK.webp",
+    spotify: "https://open.spotify.com/album/4TLi6XAREzVWWkgtMQagJc",
+    apple: "https://music.apple.com/us/album/delulu-pack-ep/1866860579",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_niDXY6ppq697_xZEdJ9B7ltpp9iy5LhoM",
+  },
+  {
+    id: 36,
+    title: "DANCING ALONE (PARKMOONCHI Mix).zip",
+    artist: "KiiiKiii",
+    year: "2025",
+    genre: "K-Pop",
+    image: "/covers/36_25_DA_KK.webp",
+    spotify: "https://open.spotify.com/album/1SrurTNG8Dgx3St8pogUtV",
+    apple: "https://music.apple.com/us/album/dancing-alone-parkmoonchi-mix-zip-ep/1833154691",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_m86SZu6WBLb4wRS4v3PDfwUqj1PnilbSM",
+  },
+  {
+    id: 37,
+    title: "UNCUT GEM",
+    artist: "KiiiKiii",
+    year: "2025",
+    genre: "K-Pop",
+    image: "/covers/37_25_UCG_KK.webp",
+    spotify: "https://open.spotify.com/album/588Ulu7KPAbdzX2arvqAnt",
+    apple: "https://music.apple.com/us/album/uncut-gem-ep/1800872866",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_nTZlQJWwMFdbgVDqFqEY2v5DQje2qEGDg",
+  },
+  {
+    id: 38,
+    title: "Aerotherapy",
+    artist: "oftheblue",
+    year: "2026",
+    genre: "K-Pop",
+    image: "/covers/38_26_AT_otb.webp",
+    spotify: "https://open.spotify.com/album/66pJWeAzkxLJ83YQmoVMry",
+    apple: "https://music.apple.com/us/album/aerotherapy-single/6832663228",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_n5-aPQ25bXAu-HykdBN5RrpVIhxXt6S-4",
+  },
+  {
+    id: 39,
+    title: "NA-sty",
+    artist: "NAYEON",
+    year: "2026",
+    genre: "K-Pop",
+    image: "/covers/39_26_NA_NA.webp",
+    spotify: "https://open.spotify.com/album/51rRu095tBKzJNUCZJRhTF",
+    apple: "https://music.apple.com/us/album/baby-angel/6828812151",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_nYaWjCLA6jfWGsYksX9uKBdVhef2sHbk0",
+  },
+  {
+    id: 40,
+    title: "Love Got Me Ooh",
+    artist: "A2O MAY & A2O",
+    year: "2026",
+    genre: "K-Pop",
+    image: "/covers/40_26_LGMO_A20MAY.webp",
+    spotify: "https://open.spotify.com/album/1EmfhyS1btZFBq3RbxUn9b",
+    apple: "https://music.apple.com/us/album/love-got-me-ooh-ep/6788713890",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_lIUiw9sU_5SHPABp4cTEnd2MnaZT8Ozms",
+  },
+  {
+    id: 41,
+    title: "I've IVE",
+    artist: "IVE",
+    year: "2023",
+    genre: "K-Pop",
+    image: "/covers/41_23_Ive_IVE.webp",
+    spotify: "https://open.spotify.com/album/0HDHNz6LfL46dbl9pG51g4",
+    apple: "https://music.apple.com/us/album/ive-ive/1680047093",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_mufA6hBJcnOnOO5S3Zb8E7H6AK_tMSy3o",
+  },
+  {
+    id: 42,
+    title: "BANG BANG",
+    artist: "IVE",
+    year: "2026",
+    genre: "K-Pop",
+    image: "/covers/42_26_BB_IVE.webp",
+    spotify: "https://open.spotify.com/album/5tBbxrd5aHP9Q8pv50pQgY",
+    apple: "https://music.apple.com/us/album/bang-bang-single/1872627662",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_kSs-p39tDVTgSC24BF67UPIshyNjRjbFQ",
+  },
+  {
+    id: 43,
+    title: "IVE SECRET",
+    artist: "IVE",
+    year: "2025",
+    genre: "K-Pop",
+    image: "/covers/43_25_IS_IVE.webp",
+    spotify: "https://open.spotify.com/album/1rhedhcbhR9KQcFTSQ6sli",
+    apple: "https://music.apple.com/us/album/ive-secret-ep/1831903462",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_krr30gFC6tosiB4NL1_TDVE-v0j-RG5uk",
+  },
+  {
+    id: 44,
+    title: "IVE EMPATHY",
+    artist: "IVE",
+    year: "2025",
+    genre: "K-Pop",
+    image: "/covers/44_25_IE_IVE.webp",
+    spotify: "https://open.spotify.com/album/0YaLbDxHTeZLT3CpDunKuT",
+    apple: "https://music.apple.com/us/album/ive-empathy-ep/1789740675",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_nf9SJ3zB4g9BgNbkmqyoZ69vZjANcJlSY",
+  },
+  {
+    id: 45,
+    title: "REBEL HEART",
+    artist: "IVE",
+    year: "2025",
+    genre: "K-Pop",
+    image: "/covers/45_25_RH_IVE.webp",
+    spotify: "https://open.spotify.com/album/0Facfeed2mATsDICeHBIz1",
+    apple: "https://music.apple.com/us/album/rebel-heart-single/1786710182",
+    youtube: "https://music.youtube.com/playlist?list=OLAK5uy_mw52p7P1m0FOIPVd7veyiygStW4ipFGds",
+  },
   ];
 
 const PER_PAGE = 16;
@@ -387,7 +596,7 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              <p style={{ fontSize: '18px', color: '#0a0b0b', fontWeight: 500, textAlign: 'center', marginTop: '10px', letterSpacing: '0.01em', fontFamily: 'Pretendard, sans-serif' }}>{album.title}</p>
+              <p style={{ fontSize: '16px', color: '#0a0b0b', fontWeight: 500, textAlign: 'center', marginTop: '10px', letterSpacing: '0.01em', fontFamily: 'Box Tape, Pretendard, sans-serif' }}>{album.title}</p>
             </div>
           ))}
         </div>
@@ -395,22 +604,22 @@ export default function Home() {
 
       {/* 페이지네이션 */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '16px 40px 28px' }}>
-        <span style={{ fontSize: '12px', color: '#888' }}>
+        <span style={{ fontSize: '11px', color: '#aaa' }}>
           {start + 1}–{Math.min(start + PER_PAGE, albums.length)} / {albums.length} covers
         </span>
-        <div style={{ display: 'flex', gap: '8px' }}>
+        <div style={{ display: 'flex', gap: '4px', alignItems: 'center' }}>
           <button onClick={() => setCurrentPage(p => Math.max(0, p - 1))} disabled={currentPage === 0}
-            style={{ fontFamily: 'Pretendard, sans-serif', fontSize: '12px', color: '#0a0b0b', background: 'none', border: '0.5px solid rgba(0,0,0,0.2)', borderRadius: '2px', padding: '6px 14px', cursor: 'pointer', opacity: currentPage === 0 ? 0.3 : 1 }}>
+            style={{ fontFamily: 'Pretendard, sans-serif', fontSize: '11px', color: '#999', background: 'none', border: 'none', padding: '6px 10px', cursor: 'pointer', opacity: currentPage === 0 ? 0.3 : 1 }}>
             ←
           </button>
           {Array.from({ length: totalPages }, (_, i) => (
             <button key={i} onClick={() => setCurrentPage(i)}
-              style={{ fontFamily: 'Pretendard, sans-serif', fontSize: '12px', color: currentPage === i ? '#F8F8F6' : '#0a0b0b', background: currentPage === i ? '#0a0b0b' : 'none', border: '0.5px solid rgba(0,0,0,0.2)', borderRadius: '2px', padding: '6px 14px', cursor: 'pointer' }}>
+              style={{ fontFamily: 'Pretendard, sans-serif', fontSize: '11px', color: currentPage === i ? '#0a0b0b' : '#bbb', fontWeight: currentPage === i ? 600 : 400, background: 'none', border: 'none', padding: '6px 10px', cursor: 'pointer' }}>
               {i + 1}
             </button>
           ))}
           <button onClick={() => setCurrentPage(p => Math.min(totalPages - 1, p + 1))} disabled={currentPage === totalPages - 1}
-            style={{ fontFamily: 'Pretendard, sans-serif', fontSize: '12px', color: '#0a0b0b', background: 'none', border: '0.5px solid rgba(0,0,0,0.2)', borderRadius: '2px', padding: '6px 14px', cursor: 'pointer', opacity: currentPage === totalPages - 1 ? 0.3 : 1 }}>
+            style={{ fontFamily: 'Pretendard, sans-serif', fontSize: '11px', color: '#999', background: 'none', border: 'none', padding: '6px 10px', cursor: 'pointer', opacity: currentPage === totalPages - 1 ? 0.3 : 1 }}>
             →
           </button>
         </div>
@@ -457,7 +666,7 @@ export default function Home() {
             <img src={selected.image} alt={selected.title}
               style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
           </div>
-          <div onClick={e => e.stopPropagation()} style={{ textAlign: 'center', animation: 'slideIn 0.5s cubic-bezier(0.16,1,0.3,1) 0.1s both' }}>
+          <div onClick={e => e.stopPropagation()} style={{ fontFamily: 'Box Tape, Pretendard, sans-serif', textAlign: 'center', animation: 'slideIn 0.5s cubic-bezier(0.16,1,0.3,1) 0.1s both' }}>
             <div style={{ fontSize: '16px', fontWeight: 500, color: '#0a0b0b' }}>{selected.title}</div>
             <div style={{ fontSize: '12px', color: '#777', marginTop: '4px' }}>
               {selected.artist} · {selected.year} · {selected.genre}
@@ -477,9 +686,10 @@ export default function Home() {
           </div>
         </div>
       )}
-      
+
       <style>{`
         @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+        @font-face { font-family: 'Box Tape'; src: url('/fonts/109Box_tape.otf') format('opentype'); font-display: swap; }
         .album-item { transition: transform 0.3s ease; overflow: hidden; }
         .album-item:hover { transform: scale(0.93); }
         .album-item:active { transform: scale(0.98); }

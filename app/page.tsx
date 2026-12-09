@@ -442,48 +442,34 @@ export default function Home() {
           onClick={() => setSelected(null)}
           style={{
             position: 'fixed', inset: 0, zIndex: 200,
-            background: '#F8F8F6', display: 'flex',
-            animation: 'fadeIn 0.4s ease',
+            background: 'rgba(248,248,246,0.55)',
+            backdropFilter: 'blur(28px)', WebkitBackdropFilter: 'blur(28px)',
+            display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
+            gap: '22px', animation: 'fadeIn 0.4s ease',
           }}>
-          <div style={{ width: '50%', overflow: 'hidden', animation: 'scaleIn 0.5s cubic-bezier(0.16,1,0.3,1)' }}>
-            <img src={selected.image} alt={selected.title}
-              style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-              onError={(e) => { (e.target as HTMLImageElement).style.background = '#ddd'; }} />
-          </div>
+          <button onClick={() => setSelected(null)}
+            style={{ position: 'absolute', top: '28px', left: '36px', background: 'none', border: 'none', cursor: 'pointer', color: '#0a0b0b', fontFamily: 'Pretendard, sans-serif', fontSize: '12px', letterSpacing: '0.04em' }}>
+            ✕ Close
+          </button>
           <div
             onClick={e => e.stopPropagation()}
-            style={{
-              width: '50%', padding: '52px 48px',
-              display: 'flex', flexDirection: 'column', justifyContent: 'space-between',
-              animation: 'slideIn 0.5s cubic-bezier(0.16,1,0.3,1) 0.1s both',
-            }}>
-            <button onClick={() => setSelected(null)}
-              style={{ position: 'absolute', top: '28px', right: '36px', background: 'none', border: 'none', cursor: 'pointer', color: '#0a0b0b', fontFamily: 'Pretendard, sans-serif', fontSize: '12px', letterSpacing: '0.04em' }}>
-              ✕ Close
-            </button>
-            <div>
-              <div style={{ fontSize: '11px', color: '#aaa', letterSpacing: '0.08em', marginBottom: '20px' }}>
-                No. {String(selected.id).padStart(2, '0')}
-              </div>
-              <div style={{ fontSize: '28px', fontWeight: 500, color: '#0a0b0b', letterSpacing: '-0.01em', marginBottom: '6px' }}>{selected.title}</div>
-              <div style={{ fontSize: '15px', color: '#555', marginBottom: '40px' }}>{selected.artist}</div>
-              <div style={{ borderTop: '0.5px solid rgba(0,0,0,0.1)', paddingTop: '20px', marginBottom: '40px' }}>
-                {[['Year', selected.year], ['Artist', selected.artist], ['Genre', selected.genre]].map(([label, value]) => (
-                  <div key={label} style={{ display: 'flex', justifyContent: 'space-between', padding: '10px 0', borderBottom: '0.5px solid rgba(0,0,0,0.06)', fontSize: '13px' }}>
-                    <span style={{ color: '#aaa' }}>{label}</span>
-                    <span style={{ color: '#0a0b0b', fontWeight: 500 }}>{value}</span>
-                  </div>
-                ))}
-              </div>
+            style={{ width: 'min(60vh, 80vw)', aspectRatio: '1', borderRadius: '24px', overflow: 'hidden', boxShadow: '0 20px 60px rgba(0,0,0,0.15)', animation: 'scaleIn 0.5s cubic-bezier(0.16,1,0.3,1)' }}>
+            <img src={selected.image} alt={selected.title}
+              style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+          </div>
+          <div onClick={e => e.stopPropagation()} style={{ textAlign: 'center', animation: 'slideIn 0.5s cubic-bezier(0.16,1,0.3,1) 0.1s both' }}>
+            <div style={{ fontSize: '16px', fontWeight: 500, color: '#0a0b0b' }}>{selected.title}</div>
+            <div style={{ fontSize: '12px', color: '#777', marginTop: '4px' }}>
+              {selected.artist} · {selected.year} · {selected.genre}
             </div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
+            <div style={{ display: 'flex', gap: '16px', justifyContent: 'center', marginTop: '14px' }}>
               {[
                 { href: selected.spotify, label: 'Spotify' },
                 { href: selected.apple, label: 'Apple Music' },
                 { href: selected.youtube, label: 'YouTube Music' },
               ].map(({ href, label }) => href && (
                 <a key={label} href={href} target="_blank" rel="noopener noreferrer"
-                  style={{ fontFamily: 'Pretendard, sans-serif', fontSize: '11px', letterSpacing: '0.06em', textTransform: 'uppercase', color: '#0a0b0b', background: 'none', border: '0.5px solid rgba(0,0,0,0.2)', borderRadius: '2px', padding: '10px 16px', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px', textDecoration: 'none' }}>
+                  style={{ fontSize: '11px', letterSpacing: '0.06em', textTransform: 'uppercase', color: '#0a0b0b', textDecoration: 'none', borderBottom: '0.5px solid rgba(0,0,0,0.4)', paddingBottom: '2px' }}>
                   {label} ↗
                 </a>
               ))}
@@ -491,7 +477,7 @@ export default function Home() {
           </div>
         </div>
       )}
-
+      
       <style>{`
         @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
         .album-item { transition: transform 0.3s ease; overflow: hidden; }

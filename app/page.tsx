@@ -314,19 +314,16 @@ export default function Home() {
 
   const totalPages = Math.ceil(albums.length / PER_PAGE);
   const start = currentPage * PER_PAGE;
-const slice = [...albums].reverse().slice(start, start + PER_PAGE);
+  const slice = [...albums].reverse().slice(start, start + PER_PAGE);
 
   return (
     <main style={{ background: '#F8F8F6', minHeight: '100vh', fontFamily: 'Pretendard, -apple-system, sans-serif' }}>
 
       {/* 네비게이션 */}
       <nav style={{
-        display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between',
-        padding: '28px 40px 24px', borderBottom: '0.5px solid rgba(0,0,0,0.1)',
+        display: 'flex', alignItems: 'flex-start', justifyContent: 'flex-end',
+        padding: '56px 40px 48px', borderBottom: '0.5px solid rgba(0,0,0,0.1)',
       }}>
-        <div style={{ fontSize: '18px', fontWeight: 700, lineHeight: 1.45, letterSpacing: '0.04em', color: '#0a0b0b' }}>
-          Album Cover Archive
-        </div>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0a0b0b" strokeWidth="1.5" style={{ cursor: 'pointer' }}>
           <circle cx="11" cy="11" r="8" /><path d="m21 21-4.35-4.35" />
         </svg>
@@ -335,62 +332,62 @@ const slice = [...albums].reverse().slice(start, start + PER_PAGE);
       {/* 그리드 */}
       <div style={{ padding: '32px 40px' }}>
         <div style={{
-          display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '20px',
+          display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: '24px 16px',
         }}>
-          {slice.map((album, i) => (
+          {slice.map((album) => (
             <div
               key={album.id}
               onClick={() => setSelected(album)}
               style={{ cursor: 'pointer' }}
             >
-            <div
-              style={{ position: 'relative', aspectRatio: '1', borderRadius: '2px', overflow: 'hidden' }}
-              className="album-item"
-            >
-              <img
-                src={album.image}
-                alt={album.title}
-                style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
-                onError={(e) => {
-                  (e.target as HTMLImageElement).style.display = 'none';
-                  (e.target as HTMLImageElement).parentElement!.style.background = '#ddd';
-                }}
-              />
-              <div className="hover-info" style={{
-                position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column',
-                justifyContent: 'space-between', padding: '14px', opacity: 0,
-                transition: 'opacity 0.35s ease', background: 'transparent', transform: 'inherit',
-              }}>
-                <div>
-                  <div style={{ fontSize: '21px', color: '#ffffff', letterSpacing: '0.06em', marginBottom: '3px' }}>{album.year}</div>
-                  <div style={{ fontSize: '28px', fontWeight: 500, color: '#fff' }}>{album.artist}</div>
-                </div>
-                <div style={{ display: 'flex', gap: '8px' }}>
-                  {album.spotify && (
-                    <a href={album.spotify} target="_blank" rel="noopener noreferrer"
-                      onClick={e => e.stopPropagation()}
-                      style={{ width: '28px', height: '28px', borderRadius: '50%', background: 'rgba(255,255,255,0.9)', display: 'flex', alignItems: 'center', justifyContent: 'center', textDecoration: 'none', color: '#0a0b0b', fontSize: '13px' }}>
-                      S
-                    </a>
-                  )}
-                  {album.apple && (
-                    <a href={album.apple} target="_blank" rel="noopener noreferrer"
-                      onClick={e => e.stopPropagation()}
-                      style={{ width: '28px', height: '28px', borderRadius: '50%', background: 'rgba(255,255,255,0.9)', display: 'flex', alignItems: 'center', justifyContent: 'center', textDecoration: 'none', color: '#0a0b0b', fontSize: '13px' }}>
-                      A
-                    </a>
-                  )}
-                  {album.youtube && (
-                    <a href={album.youtube} target="_blank" rel="noopener noreferrer"
-                      onClick={e => e.stopPropagation()}
-                      style={{ width: '28px', height: '28px', borderRadius: '50%', background: 'rgba(255,255,255,0.9)', display: 'flex', alignItems: 'center', justifyContent: 'center', textDecoration: 'none', color: '#0a0b0b', fontSize: '13px' }}>
-                      Y
-                    </a>
-                  )}
+              <div
+                style={{ position: 'relative', aspectRatio: '1', borderRadius: '16px', overflow: 'hidden' }}
+                className="album-item"
+              >
+                <img
+                  src={album.image}
+                  alt={album.title}
+                  style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+                  onError={(e) => {
+                    (e.target as HTMLImageElement).style.display = 'none';
+                    (e.target as HTMLImageElement).parentElement!.style.background = '#ddd';
+                  }}
+                />
+                <div className="hover-info" style={{
+                  position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column',
+                  justifyContent: 'space-between', padding: '14px', opacity: 0,
+                  transition: 'opacity 0.35s ease', background: 'transparent', transform: 'inherit',
+                }}>
+                  <div>
+                    <div style={{ fontSize: '21px', color: '#ffffff', letterSpacing: '0.06em', marginBottom: '3px' }}>{album.year}</div>
+                    <div style={{ fontSize: '28px', fontWeight: 500, color: '#fff' }}>{album.artist}</div>
+                  </div>
+                  <div style={{ display: 'flex', gap: '8px' }}>
+                    {album.spotify && (
+                      <a href={album.spotify} target="_blank" rel="noopener noreferrer"
+                        onClick={e => e.stopPropagation()}
+                        style={{ width: '28px', height: '28px', borderRadius: '50%', background: 'rgba(255,255,255,0.9)', display: 'flex', alignItems: 'center', justifyContent: 'center', textDecoration: 'none', color: '#0a0b0b', fontSize: '13px' }}>
+                        S
+                      </a>
+                    )}
+                    {album.apple && (
+                      <a href={album.apple} target="_blank" rel="noopener noreferrer"
+                        onClick={e => e.stopPropagation()}
+                        style={{ width: '28px', height: '28px', borderRadius: '50%', background: 'rgba(255,255,255,0.9)', display: 'flex', alignItems: 'center', justifyContent: 'center', textDecoration: 'none', color: '#0a0b0b', fontSize: '13px' }}>
+                        A
+                      </a>
+                    )}
+                    {album.youtube && (
+                      <a href={album.youtube} target="_blank" rel="noopener noreferrer"
+                        onClick={e => e.stopPropagation()}
+                        style={{ width: '28px', height: '28px', borderRadius: '50%', background: 'rgba(255,255,255,0.9)', display: 'flex', alignItems: 'center', justifyContent: 'center', textDecoration: 'none', color: '#0a0b0b', fontSize: '13px' }}>
+                        Y
+                      </a>
+                    )}
+                  </div>
                 </div>
               </div>
-            </div>
-            <p style={{ fontSize: '18px', color: '#0a0b0b', fontWeight: 500, textAlign: 'center', marginTop: '10px', letterSpacing: '0.01em', fontFamily: 'Pretendard, sans-serif' }}>{album.title}</p>
+              <p style={{ fontSize: '18px', color: '#0a0b0b', fontWeight: 500, textAlign: 'center', marginTop: '10px', letterSpacing: '0.01em', fontFamily: 'Pretendard, sans-serif' }}>{album.title}</p>
             </div>
           ))}
         </div>

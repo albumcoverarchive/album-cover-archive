@@ -515,7 +515,7 @@ const albums: Album[] = [
   },
   ];
 
-const PER_PAGE = 16;
+const PER_PAGE = 20;
 
 export default function Home() {
   const [currentPage, setCurrentPage] = useState(0);
@@ -523,7 +523,7 @@ export default function Home() {
 
   const totalPages = Math.ceil(albums.length / PER_PAGE);
   const start = currentPage * PER_PAGE;
-  const slice = [...albums].reverse().slice(start, start + PER_PAGE);
+   const slice = [...albums].reverse().slice(start, start + PER_PAGE);
 
   return (
     <main style={{ background: '#F8F8F6', minHeight: '100vh', fontFamily: 'Pretendard, -apple-system, sans-serif' }}>
@@ -568,8 +568,8 @@ export default function Home() {
                   transition: 'opacity 0.35s ease', background: 'transparent', transform: 'inherit',
                 }}>
                   <div>
-                    <div style={{ fontSize: '21px', color: '#ffffff', letterSpacing: '0.06em', marginBottom: '3px' }}>{album.year}</div>
-                    <div style={{ fontSize: '28px', fontWeight: 500, color: '#fff' }}>{album.artist}</div>
+                    <div style={{ fontFamily: 'Baumans, Pretendard, sans-serif', fontSize: '21px', color: '#ffffff', letterSpacing: '0.06em', marginBottom: '3px' }}>{album.year}</div>
+                    <div style={{ fontFamily: 'Baumans, Pretendard, sans-serif', fontSize: '28px', fontWeight: 500, color: '#fff' }}>{album.artist}</div>
                   </div>
                   <div style={{ display: 'flex', gap: '8px' }}>
                     {album.spotify && (
@@ -596,7 +596,7 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              <p style={{ fontSize: '16px', color: '#0a0b0b', fontWeight: 500, textAlign: 'center', marginTop: '10px', letterSpacing: '0.01em', fontFamily: 'Box Tape, Pretendard, sans-serif' }}>{album.title}</p>
+              <p style={{ fontSize: '16px', color: '#0a0b0b', fontWeight: 500, textAlign: 'center', marginTop: '10px', letterSpacing: '0.01em', fontFamily: 'Baumans, Pretendard, sans-serif' }}>{album.title}</p>
             </div>
           ))}
         </div>
@@ -631,7 +631,7 @@ export default function Home() {
         padding: '40px', display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end',
       }}>
         <div>
-          <div style={{ fontSize: '16px', fontWeight: 500, lineHeight: 1.45, letterSpacing: '0.04em', color: '#0a0b0b', marginBottom: '14px' }}>
+          <div style={{ fontSize: '11px', fontWeight: 400, lineHeight: 1.7, letterSpacing: '0.04em', color: '#0a0b0b', marginBottom: '14px' }}>
             Album Cover Archive
           </div>
           <div style={{ fontSize: '11px', color: '#aaa', lineHeight: 1.7, maxWidth: '380px' }}>
@@ -666,7 +666,7 @@ export default function Home() {
             <img src={selected.image} alt={selected.title}
               style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
           </div>
-          <div onClick={e => e.stopPropagation()} style={{ fontFamily: 'Box Tape, Pretendard, sans-serif', textAlign: 'center', animation: 'slideIn 0.5s cubic-bezier(0.16,1,0.3,1) 0.1s both' }}>
+          <div onClick={e => e.stopPropagation()} style={{ fontFamily: 'Baumans, Pretendard, sans-serif', textAlign: 'center', animation: 'slideIn 0.5s cubic-bezier(0.16,1,0.3,1) 0.1s both' }}>
             <div style={{ fontSize: '16px', fontWeight: 500, color: '#0a0b0b' }}>{selected.title}</div>
             <div style={{ fontSize: '12px', color: '#777', marginTop: '4px' }}>
               {selected.artist} · {selected.year} · {selected.genre}
@@ -689,7 +689,7 @@ export default function Home() {
 
       <style>{`
         @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
-        @font-face { font-family: 'Box Tape'; src: url('/fonts/109Box_tape.otf') format('opentype'); font-display: swap; }
+        @import url('https://fonts.googleapis.com/css2?family=Baumans&display=swap');
         .album-item { transition: transform 0.3s ease; overflow: hidden; }
         .album-item:hover { transform: scale(0.93); }
         .album-item:active { transform: scale(0.98); }
